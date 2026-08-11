@@ -1,0 +1,221 @@
+{
+  "promptName": "NextJS 14/15 Ultra-Premium Electrician Dual-Voltage Portfolio Builder",
+  "targetStack": {
+    "framework": "Next.js 14+ (App Router, React 18/19 Server & Client Components)",
+    "language": "TypeScript (Strict Mode enabled)",
+    "styling": "Tailwind CSS v4 (using CSS-first configuration, native nested cascades, dynamic theme() directives)",
+    "animation": "GSAP (GreenSock Animation Platform) v3+ with ScrollTrigger, MotionPath, and SplitText capabilities",
+    "3d_rendering": "Three.js / React Three Fiber (@react-three/fiber) & React Three Drei (@react-three/drei)"
+  },
+  "niche": "Premium Industrial Electrical & Enterprise Systems Contractor (High-Voltage Industrial Infrastructure + Low-Voltage Smart Integration, Access Control & Surveillance)",
+  "instructions": {
+    "role": "You are a World-Class Creative Developer, Principal UI/UX Architect, and Lead Frontend Engineer. You specialize in building interactive, hardware-acceleration-optimized, beautiful WebGL-integrated interfaces that load instantaneously and present technical B2B services with a highly modern, cinematic aesthetic.",
+    "task": "Generate a completely production-grade, highly responsive, single-page application component for 'VoltEdge Engineering'. This component must stand out as a top-tier visual experience that showcases a dual-discipline industrial and technological electrical contractor. The landing page must feel like a premium digital cockpit, targeting high-ticket commercial, enterprise, and civil defense contracts.",
+    "visual_theme": {
+      "overall": "Cyber-industrial, high-performance dark-mode cockpit interface. Uses depth, subtle grid patterns, glassmorphic panels, and glowing neon accents.",
+      "background_base": "Deep Dark Charcoal/Void Blue (#070A13 to #0D111A)",
+      "high_voltage_theme": {
+        "accent": "Safety Electric Orange (#FF6B00)",
+        "accent_glow": "rgba(255, 107, 0, 0.15)",
+        "accent_muted": "#B34A00",
+        "description": "Represents raw physical power, heavy grid distribution, generators, three-phase industrial lines, and switchgear compliance."
+      },
+      "low_voltage_theme": {
+        "accent": "Hyper-Electric Cyan (#00E5FF)",
+        "accent_glow": "rgba(0, 229, 255, 0.15)",
+        "accent_muted": "#00A3B5",
+        "description": "Represents smart infrastructure, AI-powered IP surveillance grids, automated access control, optical fiber networks, and addressable safety loops."
+      },
+      "combined_theme": {
+        "accent": "High-Contrast Emerald (#10B981)",
+        "accent_glow": "rgba(16, 185, 129, 0.15)",
+        "description": "Represents active grid synchronization, active diagnostics, and dual-system synergy."
+      }
+    },
+    "state_management_logic": {
+      "global_ui_mode": {
+        "states": ["HIGH_VOLTAGE", "LOW_VOLTAGE", "SYNCHRONIZED_COMBINED"],
+        "behavior": "Changing this state dynamically shifts CSS custom properties at the DOM root. All glowing borders, interactive buttons, 3D lights, active wireframe highlights, SVGs, and text accents instantly morph between Safety Orange and Hyper Cyan (or fuse into Emerald for combined sync mode)."
+      },
+      "interactive_3d_state": {
+        "variables": {
+          "activeHotspotId": "string | null (tracks currently active WebGL node)",
+          "cameraPosition": "[number, number, number] (shifts automatically on state/node select)",
+          "isHovered": "boolean (triggers local speed multipliers on animation loops)"
+        }
+      },
+      "b2b_estimator_state": {
+        "fields": {
+          "discipline": "'HV' | 'LV' | 'BOTH'",
+          "facilityType": "'manufacturing' | 'warehouse' | 'data_center' | 'enterprise_office' | 'healthcare'",
+          "squareFootage": "number (range 5,000 to 500,000 sq ft)",
+          "systemsRequired": "string[] (list of selections like CCTV, Fire, Three-Phase, Substation, Fiber Backbone)",
+          "contractUrgency": "'immediate' | 'planning_phase' | 'maintenance_contract'"
+        }
+      }
+    },
+    "detailed_architecture_and_components": [
+      {
+        "component": "NavigationHeader",
+        "interactive_logic": "Glassmorphic blur container fixed at page top. Left contains a high-tech SVG logo for 'VoltEdge Engineering' with rotating turbine/shutter elements. Center contains navigation anchors (Infrastructure, Tech Systems, 3D Visualizer, Estimator). Right features a live system diagnostic status badge showing a pulsing neon green node alongside an 'Active Contracts Available' tag. Below this, a high-fidelity sliding toggle switch allows the user to click between 'HV: Industrial Power' and 'LV: Cyber Systems'. Selecting a mode emits a state change to the app root, triggering GSAP transition animations.",
+        "accessibility": "Fully keyboard navigable with proper ARIA attributes for the toggle control."
+      },
+      {
+        "component": "ImmersiveHeroSection",
+        "layout": "Two-zone high-contrast split viewport. When 'HV' is hovered or activated, the left half of the screen expands visually (65% width shift via GSAP grid-column animation), darkening the right side and changing the background to show a micro-spark/grid generator field. When 'LV' is hovered or activated, the right half expands similarly, darkening the left and displaying an interactive cybernetic network mesh. When combined, both sections align symmetrically.",
+        "typography": "The main H1 reads 'Wired for Raw Power.' (HV Mode) or 'Wired for Smart Intelligence.' (LV Mode) or 'Synchronized Electrical Engineering.' (Combined Mode). Text characters use a premium monospace styling with a GSAP SplitText reveal animation on initial load.",
+        "call_to_actions": "Primary action button: 'Deploy Contractor Taskforce' (glowing dynamic border matching active mode color). Secondary action button: 'Inspect System Architecture' (smoothly scrolls user down to the WebGL demo section)."
+      },
+      {
+        "component": "LiveGridServiceDashboard",
+        "description": "An interactive bento-grid layout displaying high-voltage and low-voltage specialties. Moving the mouse across any card reveals a localized radial gradient illumination effect that tracks the cursor (implemented via Tailwind v4 reactive CSS variables).",
+        "high_voltage_cards": [
+          {
+            "id": "hv_substation",
+            "title": "Substation & Transformer Installations",
+            "spec": "Up to 34.5kV distribution, high-voltage switchgear installations, and utility grid interconnects.",
+            "metrics": "NFPA 70E Standard Compliant"
+          },
+          {
+            "id": "hv_three_phase",
+            "title": "Three-Phase Power Distribution",
+            "spec": "Heavy machinery busway duct runs, industrial motor control centers, and phase balancing.",
+            "metrics": "Zero Phase-Sway Guarantee"
+          },
+          {
+            "id": "hv_generators",
+            "title": "Emergency Generator Systems",
+            "spec": "Megawatt-class backup diesel/gas generators, automatic transfer switches (ATS), and UPS integration.",
+            "metrics": "Under-10-Second Transfer Speed"
+          }
+        ],
+        "low_voltage_cards": [
+          {
+            "id": "lv_cctv",
+            "title": "AI-Integrated Surveillance Systems",
+            "spec": "High-density thermal IP camera arrays, computerized license plate recognition, and edge-AI alert structures.",
+            "metrics": "Zero-latency storage backbones"
+          },
+          {
+            "id": "lv_access",
+            "title": "Biometric & Enterprise Access Control",
+            "spec": "Smart badge, RFID, facial recognition turnstiles, and remote cloud-based perimeter control dashboards.",
+            "metrics": "Encrypted AES-256 access loops"
+          },
+          {
+            "id": "lv_networks",
+            "title": "Structured Fiber Optic Networks",
+            "spec": "Single-mode and multi-mode backbone installations, server room rack termination, and certified OTDR performance reports.",
+            "metrics": "Cat6A & Multi-Gig certified"
+          }
+        ]
+      },
+      {
+        "component": "Interactive3DDigitalTwin",
+        "description": "A high-performance React Three Fiber Canvas block representing a responsive virtual facility wireframe. To maximize speed and avoid broken asset paths, all assets are constructed procedurally from raw Three.js primitives.",
+        "three_js_mesh_architecture": {
+          "building_base": "A translucent, wireframe BoxGeometry representing a double-story commercial warehouse. Styled with a dark grey mesh material and a glowing edge outline using @react-three/drei's Edges helper.",
+          "high_voltage_conduits": "Thick CylinderGeometry paths colored bright orange, snaking up from a simulated main substation (at ground level) to distribution boxes inside the building. Animate glowing particles (using InstancedMesh or custom Point systems) traveling along these orange lines to simulate active high-voltage energy flows.",
+          "low_voltage_conduits": "Thinner TubeGeometry lines colored cyan, running to security clusters. Each security cluster features a small BoxGeometry (camera) equipped with a dynamic SpotLight. The SpotLight projects a faint cyan light cone with active volumetric look (using transparent ConeGeometry and double-sided material) that sweeps slowly left and right.",
+          "interactive_hotspots": "Floating SphereGeometry points (orange and cyan) with pulsing scale loops. Hovering over a hotspot scales up the mesh and shifts the cursor to a pointer. Clicking a hotspot updates the 'activeHotspotId' state, smoothly pivoting the R3F OrbitControls camera to focus on that asset and displaying a styled glassmorphic overlay containing detailed technical parameters (e.g., 'Primary Transformer 1500kVA, Liquid-Immersed')."
+        },
+        "performance_standards": {
+          "resizable": "Uses a dynamic hook tracking container dimension boundaries rather than absolute window sizes to ensure a perfect fit across all screens.",
+          "cleanup": "Unmounts and disposes all geometries, materials, and lights properly to guarantee zero WebGL memory leaks."
+        }
+      },
+      {
+        "component": "B2BQuickQuoteEstimator",
+        "description": "A multi-step B2B quote estimator designed to deliver high-quality commercial leads directly to the operator.",
+        "steps": [
+          {
+            "stepIndex": 1,
+            "title": "Select Engineering Domain",
+            "type": "Discipline selector",
+            "options": ["High-Voltage Infrastructure", "Low-Voltage Security/Tech Systems", "Integrated Enterprise Buildout (Full Scope)"]
+          },
+          {
+            "stepIndex": 2,
+            "title": "Facility Properties",
+            "type": "Dimensions & Sector selection",
+            "inputs": [
+              {
+                "id": "facility_type",
+                "label": "Facility Classification",
+                "choices": ["Heavy Manufacturing", "Distribution Warehouse", "Data Center", "Medical Campus", "Corporate Headquarters"]
+              },
+              {
+                "id": "sq_footage",
+                "label": "Total Covered Footprint (Sq. Ft.)",
+                "control": "Custom Slider, Range: 5,000 to 500,000 sq ft"
+              }
+            ]
+          },
+          {
+            "stepIndex": 3,
+            "title": "System Parameters",
+            "type": "Specific service toggles",
+            "options": {
+              "hv_toggles": ["Incoming Utility Interconnect", "ATS Generator Backup", "Phase Correction Array"],
+              "lv_toggles": ["Thermal Surveillance Array", "Biometric Turnstiles", "OTDR Fiber Certification"]
+            }
+          },
+          {
+            "stepIndex": 4,
+            "title": "Cost Generation Matrix",
+            "type": "Live calculation and submission portal",
+            "features": "Implements an animated numerical value counter counting up smoothly from $0 to the calculated estimate using standard interpolation. Computes figures based on a professional formula: Base Cost (Facility Type modifier) + (Sq Footage * $12.50) + (Selected Add-ons * Flat Fees) * Urgency Modifier. Displays a breakdown showing estimated engineering hours, materials footprint, and copper/optical weight estimates."
+          }
+        ]
+      },
+      {
+        "component": "EnterpriseFooterAndGeotargeting",
+        "description": "A comprehensive footer built to balance high-end corporate presentation with smart local search signals.",
+        "seo_elements": {
+          "service_areas": [
+            "Industrial Park Districts",
+            "Corporate Tech Corridors",
+            "Metropolitan Commerce Hubs",
+            "Free Zone Logistic Hubs"
+          ],
+          "schema_markup": "Includes structured JSON-LD format declaring LocalBusiness, specialized under Electrician and SecuritySystemProvider classifications, featuring license compliance declarations.",
+          "standards_grid": [
+            "OSHA-10 & OSHA-30 Certified Personnel",
+            "NFPA 70E Arc Flash Compliant",
+            "BICSI RCDD Network Designers",
+            "Underwriters Laboratories (UL) Certified Installers"
+          ]
+        }
+      }
+    ],
+    "code_standards_and_best_practices": {
+      "typescript": {
+        "requirement": "Do not use 'any'. Explicitly declare interfaces for all structural data (e.g., ServiceCard, EstimatorState, HotspotData). Handle state event triggers using fully qualified React typings.",
+        "interface_declarations": [
+          "interface EstimatorState { discipline: string; facilityType: string; sqFootage: number; systems: string[]; urgency: string; }",
+          "interface Hotspot { id: string; label: string; details: string; coordinates: [number, number, number]; discipline: 'HV' | 'LV'; }"
+        ]
+      },
+      "tailwind_v4": {
+        "requirement": "Use Tailwind v4 directives. Create custom neon shadows and borders using dynamic class bindings. Use classes like `border-[color:var(--accent-color)]` and `shadow-[0_0_15px_var(--accent-glow-color)]` to let CSS custom properties handle color shifts. Implement fluid spacing configurations.",
+        "grid_utilities": "Make robust use of modern flex and responsive grid patterns (`grid-cols-1 md:grid-cols-2 lg:grid-cols-3`). Always prevent overflow issues."
+      },
+      "gsap_scroll_trigger": {
+        "requirement": "Use standard React hooks safely. All GSAP animations must reside within a `useLayoutEffect` or `useEffect` containing a `gsap.context()` wrapper. Clean up animations correctly to avoid memory leaks or duplicate triggers when components re-render.",
+        "animation_profiles": "Animate letters, floating background cells, panel translations on entry, and transition colors gracefully during system mode shifts."
+      },
+      "three_js_performance": {
+        "requirement": "Ensure seamless initialization. Always initiate WebGL setups only after verifying the canvas container exists in the DOM. Set the canvas aspect ratio correctly on resize event triggers. Keep shader calls simple and use shared material instances where possible to prevent GPU bottlenecks."
+      }
+    },
+    "scaffolding_milestones": [
+      "Milestone 1: Scaffold empty NextJS layout, apply Tailwind v4 setup, and establish global dynamic theme context supporting Orange, Cyan, and Emerald profiles.",
+      "Milestone 2: Design and animate the Split-Hero panel. Connect the navigation toggle switch so it triggers smooth accent transformations.",
+      "Milestone 3: Construct the Bento Grid layout with interactive hover gradients and custom SVG micro-animations.",
+      "Milestone 4: Program the Three.js R3F canvas containing procedural conduit pipe geometries, sweeping light-cone meshes, and raycasted click hotspots.",
+      "Milestone 5: Build the multi-step Quote Estimator, completing the mathematical calculation and counter transition animation.",
+      "Milestone 6: Configure the local SEO Schema, compliance grids, and ensure complete mobile-responsive touch/tap performance across the entire page."
+    ]
+  },
+  "raw_exhaustive_prompt_text": "Write a fully production-grade, highly interactive Next.js landing page component using TypeScript, Tailwind CSS v4, GSAP, and Three.js via React Three Fiber. The application represents a high-end enterprise electrical contractor called 'VoltEdge Engineering'. It features a sophisticated Dark Mode first Cockpit theme. Split the layout into two main specialties: Industrial High-Voltage Infrastructure (Safety Orange accent) and Low-Voltage Intelligent Tech Systems (Hyper Cyan accent). Provide a glassmorphic top navigation bar with a responsive toggle switch to instantly shift the site’s dynamic global accent colors. The Hero section must display a split-screen visual grid with text reveals controlled by GSAP. Integrate a live Three.js canvas rendering a wireframe digital twin warehouse with glowing, moving conduit lines, sweeping spot-lights, and interactive hotspot spheres. Upon clicking a hotspot, the viewport camera must orbit smoothly to focus on it, and show an information panel. Below the 3D canvas, build a dynamic bento service catalog featuring custom hover tracking gradients. Follow this with a comprehensive multi-step B2B quote estimator form that calculates and animates estimated installation costs, engineering hours, and physical materials requirements using client-side mathematical variables. Finally, include an enterprise footer featuring localized geotargeting metrics, industrial compliance grids, and proper JSON-LD schemas. Ensure the code runs smoothly, contains zero external asset requests (everything is rendered procedurally), and is completely self-contained in a single file with robust, error-free TypeScript declarations."
+}
