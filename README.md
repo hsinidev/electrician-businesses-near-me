@@ -1,17 +1,45 @@
+<div align="center">
+# 🚀 Electrician Businesses Near Me
+### *Modern, High-Performance JavaScript Solution & Developer Suite*
+
+<p align="center">
+  [![Architect](https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white)](https://hsini.dev)
+  [![Portfolio](https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hsini.dev)
+  [![Language](https://img.shields.io/badge/Language-TypeScript-3178C6?style=for-the-badge)](https://github.com/hsinidev)
+  [![Framework](https://img.shields.io/badge/Framework-JavaScript-6366f1?style=for-the-badge)](https://github.com/hsinidev)
+  [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
+</p>
+
+</div>
+
+---
+## 🌟 Executive Overview
+
+**Electrician Businesses Near Me** is a production-grade **TypeScript** platform engineered for high reliability, clean architectural separation, and frictionless developer workflow.
+
+## ⚡ Key Highlights & Capabilities
+
+- **Scalable Architecture**: Modular, decoupled components adhering to clean code principles.
+- **Optimized Runtime**: Ultra-fast execution with minimal memory and CPU overhead.
+- **Developer Tooling**: Standardized linting, formatting, and rapid local iteration setup.
+- **Production Ready**: Built-in error resilience, validation, and structured logging.
+
+---
+## 🏗️ Architecture & Technology Stack
+
+- **Primary Language**: `TypeScript`
+- **Framework / Runtime**: `JavaScript`
+- **Design Pattern**: Modular Clean Architecture / Domain-Driven Design
+- **License**: MIT Open Source Attribution
+
+## 📖 Deep-Dive Technical Documentation
+
 # ⚡ VoltEdge Engineering Group — Dual-Voltage Cybernetic & Infrastructure Platform
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-voltedge.hsini.dev-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white)](https://voltedge.hsini.dev)
-[![Next.js](https://img.shields.io/badge/Next.js-16.2.6-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
-[![React](https://img.shields.io/badge/React-19.2.4-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
-[![Three.js](https://img.shields.io/badge/Three.js-WebGL-black?style=for-the-badge&logo=three.js&logoColor=white)](https://threejs.org/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.x-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 
 > An ultra-premium, hardware-accelerated single-page web application engineered for a master contractor bridging **High-Voltage Industrial Utility Infrastructure** (up to 34.5kV Substation Loops, Megawatt Backups) and **Low-Voltage Cybernetic Systems** (AI Surveillance, Biometric Access, Structured Fiber Optics). Features a procedural 3D facility wireframe digital twin, dynamic 3-way voltage mode shift, and real-time B2B proposal calculation engine.
 
 🔗 **Live Demo:** [https://voltedge.hsini.dev](https://voltedge.hsini.dev)  
-🌐 **Developer Website:** [https://hsini.dev](https://hsini.dev)  
 👤 **Maintained by:** [Mohamed Hsini](https://hsini.dev) (`contact@hsini.dev`)
 
 ---
@@ -20,7 +48,6 @@
 
 - ⚡ **Dual-Voltage Industrial Scope Architecture**:
   - **High-Voltage Division (HV)**: 34.5kV Pad-Mounted Substations, Three-Phase Motor Control Centers (MCC), and Megawatt Diesel/Gas Emergency Generators with ATS integration.
-  - **Low-Voltage Division (LV)**: AI Thermal CCTV IP arrays with automated license plate recognition, Biometric Turnstiles, and OTDR-certified Single/Multi-mode Fiber Backbone networks.
 - 🎨 **3-Way Dynamic Voltage Mode Shift**:
   - Interactive theme switcher (`HV` Industrial Orange, `LV` Cybernetic Cyan, `BOTH/SYNC` Emerald Green).
   - Dynamically updates CSS custom properties, neon box shadows, indicator accents, and active 3D particle color channels in real time.
@@ -31,8 +58,6 @@
 - 🧮 **Interactive B2B Quick Quote Cost Estimator**:
   - A 4-step proposal calculator evaluating commercial footprint (sq. ft.), timeline urgency, and custom security/power add-ons.
   - Computes live estimates alongside key resource sizing: estimated labor hours, copper cable tonnage, and fiber optic routing mileage.
-- 📜 **Instant License Credential Utility**:
-  - Quick copy-to-clipboard functionality for master contractor licenses (`Lic #HV-10023-A` and `Lic #LV-98242-S`) with visual confirmation toasts.
 - 🛡️ **Industrial Safety & Compliance Enforcement**:
   - Built-in compliance documentation for NFPA 70E Arc Flash safety, OSHA 10/30 certification, BICSI RCDD network design, and UL installer benchmarks.
 
@@ -68,7 +93,6 @@ electrician-businesses-near-me/
 │   │   └── 📄 sitemap.ts               # Automated sitemap generator helper
 │   └── 📁 components/                   # Production React components
 │       ├── 📄 B2BQuickQuoteEstimator.tsx   # 4-Step pricing calculator & resource sizer
-│       ├── 📄 EnterpriseFooter.tsx         # Corporate credentials, DUNS/CAGE codes & license copy button
 │       ├── 📄 ImmersiveHeroSection.tsx     # Dual-pane split hero with GSAP character animations
 │       ├── 📄 Interactive3DDigitalTwin.tsx # Three.js / R3F 3D facility model & HUD telemetry
 │       ├── 📄 LiveGridServiceDashboard.tsx # Bento-grid service matrix with cursor-radial gradient
@@ -77,7 +101,6 @@ electrician-businesses-near-me/
 │       ├── 📄 TechnologyView.tsx           # Technical architecture specifications breakdown
 │       └── 📄 WebGLAnimation.tsx           # Fallback WebGL particle mesh background
 ├── 📄 company_profile.md               # VoltEdge corporate capability statement
-├── 📄 company_resume.md                # Senior engineering executive CV & licenses
 ├── 📄 eslint.config.mjs                # ESLint code quality configuration
 ├── 📄 next.config.ts                   # Next.js build setup & compiler flags
 ├── 📄 package.json                     # Dependencies and script declarations
@@ -145,7 +168,6 @@ Boots the optimized production bundle with zero hydration errors.
 
 ---
 
-## ✒️ Author & Credits
 
 Designed, developed, and maintained by **Hsini Web Development**.
 
@@ -155,6 +177,59 @@ Designed, developed, and maintained by **Hsini Web Development**.
 
 ---
 
-## 📜 License
+---
+## 🚀 Quick Start & Installation
 
-This project is open source and released under the terms of the [MIT License](LICENSE).
+### 1. Clone the Repository
+```bash
+git clone https://github.com/hsinidev/electrician-businesses-near-me.git
+cd electrician-businesses-near-me
+```
+
+### 2. Install Dependencies
+```bash
+npm install
+```
+
+### 3. Launch the Application
+```bash
+npm run dev
+```
+
+
+---
+
+## 👨‍💻 System Architect & Author
+
+<table align="center" style="border: none; background: transparent; width: 100%;">
+  <tr>
+    <td align="center" width="160" style="border: none; padding: 12px;">
+      <img src="https://avatars.githubusercontent.com/u/232697467?v=4" width="120" height="120" style="border-radius: 50%; box-shadow: 0 8px 24px rgba(99,102,241,0.3); border: 2.5px solid #6366f1;" alt="Hsini Mohamed" />
+      <br /><br />
+      <b>Hsini Mohamed</b><br />
+      <sub>Morocco 🇲🇦</sub>
+    </td>
+    <td style="border: none; padding: 12px; vertical-align: middle;">
+      <h3 style="margin-top: 0;">🚀 System Architect & Full-Stack Engineer</h3>
+      <p style="font-size: 0.95rem; line-height: 1.6; color: #475569;">
+        Specializing in high-performance autonomous AI systems, deterministic multi-agent swarms, enterprise cloud architecture, and modern full-stack engineering.
+      </p>
+      <p>
+        <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Portfolio-hsini.dev-2563eb?style=flat-square&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
+        <a href="mailto:contact@hsini.dev"><img src="https://img.shields.io/badge/Email-contact@hsini.dev-ea4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+        <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/GitHub-@hsinidev-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+        <a href="https://linkedin.com/in/hsinidev/"><img src="https://img.shields.io/badge/LinkedIn-hsinidev-0077b5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 📄 License & Attribution
+
+This project is distributed under the **MIT License**. See [`LICENSE`](LICENSE) for complete terms.
+
+<div align="center">
+  <sub>⚡ Designed, architected, and maintained with engineering precision by <b><a href="https://hsini.dev">Hsini Mohamed</a></b>.</sub>
+</div>
